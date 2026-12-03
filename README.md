@@ -59,16 +59,4 @@
 | 49 | [Q49.py](Q49.py) | Demonstrate the difference between integer and floating-point values. |
 | 50 | [Q50.py](Q50.py) | Store personal details in separate variables and display them in a formatted manner. |
 
-## How to Run
 
-Run any Python program using:
-
-```bash
-python Q01.py
-```
-
-Replace `Q01.py` with the required file name.
-
-## Repository Files
-
-This repository contains 50 Python programs covering Python basics, variables, data types, type conversion, built-in functions, strings, lists, tuples, dictionaries and user input.

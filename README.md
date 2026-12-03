@@ -60,3 +60,4 @@
 | 50 | [Q50.py](Q50.py) | Store personal details in separate variables and display them in a formatted manner. |
 
 
+
